@@ -1,0 +1,23 @@
+THS INGENIERÍA · HOME
+
+SUBIR
+Sube todo el contenido de esta carpeta (no solo index.html) a la raíz del hosting o a una subcarpeta.
+Las rutas son relativas, así que funciona en cualquiera de las dos. No necesita instalación.
+
+ANTES DE PASARLO A PRODUCCIÓN
+1. Formulario: hoy el envío es una simulación y no llega ningún correo. Para activarlo, abre index.html,
+   busca window.THS_FORMULARIO (al final) y pon la dirección que recibe el formulario.
+   Envía por POST: nombre, empresa, correo, telefono, mensaje y servicio. Espera una respuesta 200.
+   Si responde con error o demora más de 15 segundos, se muestra el aviso de envío fallido.
+2. "Responderemos a la brevedad" (popup de confirmación) es un texto provisorio: falta el plazo del cliente.
+3. "Ver más", los servicios del menú y "Conocer al equipo" llevan a secciones de esta misma página:
+   faltan las páginas internas. "Proyectos" lleva al sitio actual, thsingenieria.cl/proyectos.
+
+CARPETAS
+index.html   la página completa
+css/         estilos
+js/          carga, menús, formulario y animaciones
+img/         fotos y logos
+fonts/       tipografía Onest (licencia abierta)
+
+El crédito "© OpenStreetMap" del mapa es obligatorio: no lo borres.
