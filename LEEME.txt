@@ -1,4 +1,4 @@
-THS INGENIERÍA · HOME
+:THS INGENIERÍA · HOME
 
 SUBIR
 Sube todo el contenido de esta carpeta (no solo index.html) a la raíz del hosting o a una subcarpeta.
@@ -19,5 +19,7 @@ css/         estilos
 js/          carga, menús, formulario y animaciones
 img/         fotos y logos
 fonts/       tipografía Onest (licencia abierta)
+
+hola
 
 El crédito "© OpenStreetMap" del mapa es obligatorio: no lo borres.
